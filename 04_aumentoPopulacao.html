@@ -6,11 +6,18 @@
     */
 
     //ENTRADA
-
+    let A = 80000;
+    let B = 200000;
+    let counter = 0;
 
     //PROCESSAMENTO
-
+        while(A < B){
+            A = A + (A * 0.030);
+            B = B + (B * 0.015);
+            counter++
+        }
 
     //SAÍDA
+    alert(counter + " anos.");
 
 </script>

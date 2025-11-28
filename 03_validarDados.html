@@ -1,21 +1,44 @@
 <meta charset="UTF-8">
 <script>
-    /*
-    PROBLEMA: VALIDAR DADOS DO USUÁRIO
-    Faça um programa que leia e valide as seguintes informações:
-    Nome: maior que 3 caracteres;
-    Idade: entre 0 e 150;
-    Salário: maior que zero;
-    Sexo: 'f' ou 'm';
-    Estado Civil: 's', 'c', 'v', 'd';
-    */
 
-    //ENTRADA
+    // ENTRADA
+    let nome = prompt("Informe seu nome:");
+    let idade = prompt("Informe sua idade:");
+    let salario = prompt("Informe seu salário:");
+    let sexo = prompt("Informe seu sexo (F/M):").toUpperCase().trim();
+    let estadoCivil = prompt("Informe seu estado civil (S/C/V/D):").toUpperCase().trim();
 
+    // PROCESSAMENTO
+    while (nome.length <= 3) {
+        alert("Nome inválido! Informe um nome com mais de 3 caracteres.");
+        nome = prompt("Informe seu nome:");
+    }
 
-    //PROCESSAMENTO
+    idade = Number(idade);
+    while (idade < 0 || idade > 150 || isNaN(idade)) {
+        alert("Idade inválida! Informe uma idade entre 0 e 150.");
+        idade = Number(prompt("Informe sua idade:"));
+    }
 
+    salario = Number(salario);
+    while (salario <= 0 || isNaN(salario)) {
+        alert("Salário inválido! Informe um valor maior que zero.");
+        salario = Number(prompt("Informe seu salário:"));
+    }
 
-    //SAÍDA
+    sexo = sexo.toUpperCase();
+    while (sexo !== "F" && sexo !== "M") {
+        alert("Sexo inválido! Informe F ou M.");
+        sexo = prompt("Informe seu sexo (F/M):").toUpperCase();
+    }
+
+    estadoCivil = estadoCivil.toUpperCase();
+    while (estadoCivil !== "S" && estadoCivil !== "C" && estadoCivil !== "V" && estadoCivil !== "D") {
+        alert("Estado civil inválido! Informe S, C, V ou D.");
+        estadoCivil = prompt("Informe seu estado civil (S/C/V/D):").toUpperCase();
+    }
+
+    // SAÍDA
+      alert("Nome: " + nome + " | Idade: " + idade + " | Salário: " + salario + " | Sexo: " + sexo + " | Estado Civil: " + estadoCivil);
 
 </script>

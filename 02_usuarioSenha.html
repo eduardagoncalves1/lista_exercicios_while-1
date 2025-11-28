@@ -6,11 +6,15 @@
     */
 
     //ENTRADA
-
+    let usuario = prompt("Informe o seu nome de usuário:");
+    let senha = prompt("Informe a sua senha:")
 
     //PROCESSAMENTO
-
-
+    while(usuario == senha) {
+        senha = prompt("Erro! O usuário e senha devem ser diferentes, informe uma nova senha.")
+    }
+   
     //SAÍDA
+    alert("Obrigado por informar os seus dados!")
 
 </script>

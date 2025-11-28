@@ -8,11 +8,18 @@
     */
 
     //ENTRADA
-
+    let num = prompt("Informe um número");
+    let invertido = " ";
 
     //PROCESSAMENTO
+    posicao = num.length - 1;
 
+    while(posicao >= 0){
+        let alg = num[posicao];
+        invertido += alg;
+        posicao--
+    }
 
+    alert("O número é " + num + ", ele invertido fica " + invertido); 
     //SAÍDA
-
 </script>

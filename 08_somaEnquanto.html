@@ -1,15 +1,21 @@
 <script>
     //Problema: Soma de números até um limite
     /*
-    Peça para o usuário inserir números sucessivamente e some - os.O programa para quando o usuário inserir 0 e então exibe a soma total.
+    Peça para o usuário inserir números sucessivamente e some-os. O programa para quando o usuário inserir 0 e então exibe a soma total.
     */
     
     //ENTRADA
-
+    let num = Number(prompt("Informe um número para ser somado:"));
+    soma = 0;
 
     //PROCESSAMENTO
-
+    while(num !== 0) {
+        soma += num;
+        num = Number(prompt("Informe outro número, caso queira para, informe '0'."));
+    }
 
     //SAÍDA
+       alert("A soma dos números informados é de: " + soma)
+
     
 </script>

@@ -6,11 +6,15 @@
     */
 
     //ENTRADA
-
+    let senha = Number(prompt("Informe a senha de quatro números:"));
 
     //PROCESSAMENTO
-
+    while (senha !== senhaCorreta) {
+        alert("Senha Incorreta");
+        senha = Number(prompt("Informe a senha de quatro números:"));
+    }
 
     //SAÍDA
+    alert("Senha Correta");
 
 </script>

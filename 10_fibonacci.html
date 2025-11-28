@@ -1,15 +1,28 @@
 <script>
-    //Problema: Fibonacci
+    // Problema: Fibonacci
     /*
     Pergunte ao usuário quantos números da sequência de Fibonacci deseja obter, usando a estrutura de repetição while.
     */
 
-    //ENTRADA
+    // ENTRADA
+    let limite = Number(prompt("Informe quantos números da sequência de Fibonacci deseja obter:"));
 
+    // valores iniciais da sequência
+    let anterior = 0;
+    let atual = 1;
 
-    //PROCESSAMENTO
+    let contador = 1;
+    let resultado = "0 ";
 
+    // PROCESSAMENTO
+    while (contador < limite) {
+        resultado += atual + " ";
+        let proximo = anterior + atual;
+        anterior = atual;
+        atual = proximo;
+        contador++;
+    }
 
-    //SAÍDA
-    
+    // SAÍDA
+    alert(resultado);
 </script>

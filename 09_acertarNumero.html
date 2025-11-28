@@ -5,11 +5,26 @@
     */
 
     //ENTRADA
+    function sortearEntre1e30() {
+     const min = 1;
+     const max = 30;
+     return Math.floor(Math.random() * (max - min + 1)) + min;
+    }
 
+    let resultado = sortearEntre1e30();
 
     //PROCESSAMENTO
+    let chute = Number(prompt("Acerte o número de 1 a 30:"));
+        while (chute !== resultado) {
+            if (chute < resultado) {
+                alert("MAIOR!");
+            } else {
+                alert("MENOR!");
+            }
+            chute = Number(prompt("Tente novamente:"));
+        }
 
-
-    //SAÍDA
+    // SAÍDA
+    alert("Acertou! O número era " + resultado);
     
 </script>
